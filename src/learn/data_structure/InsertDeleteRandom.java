@@ -33,11 +33,10 @@ public class InsertDeleteRandom {
             if (!map.containsKey(val)) {
                 return false;
             }
-            int valIndex = map.get(val); // value在hashmap里的位置
+            int valIndex = map.get(val); // value在arr里的位置
             int endValue = arr.get(arr.size() - 1); // arr末尾元素
             map.put(endValue, valIndex); // 把集合末尾元素放到map中被移除的元素的位置
             arr.set(valIndex, endValue); // 把末尾元素endValue放到arr中被移除val的位置，相当于从arr里移除val
-            // map和集合
             map.remove(val);
             arr.remove(arr.size() - 1); // 把末尾元素删除
             return true;
