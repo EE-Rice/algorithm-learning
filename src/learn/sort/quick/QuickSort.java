@@ -41,7 +41,7 @@ public class QuickSort {
     public static void quickSort1(int l, int r) {
         // l == r仅有一个数
         // l > r，范围不存在，不用管
-        if (l >= r) return;
+        if (l >= r) {return;}
 
         // 随机这一下，常数时间比较大
         // 但只有这一下随机，才能在概率是把快速排序的时间复杂度收敛到O(nlogn)
@@ -84,7 +84,7 @@ public class QuickSort {
     /// 随机快速排序改进版(推荐)
     // 可以通过所有测试用例
     public static void quickSort2(int l, int r) {
-        if (l >= r) return;
+        if (l >= r) {return;}
 
         // 随机这一下，常数时间比较大
         // 但只有这一下随机，才能在概率上把快速排序的时间复杂度收敛到O(n * logn)
@@ -113,7 +113,7 @@ public class QuickSort {
         while (i <= last) {
             if (arr[i] == x) {
                 i++;
-            } else if (arr[i] <= x) {
+            } else if (arr[i] < x) {
                 swap(i++, first++);
             } else  {
                 swap(i, last--);
