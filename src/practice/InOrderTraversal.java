@@ -1,5 +1,5 @@
 // package learn.tree.binary;
-package repeat;
+package practice;
 
 import java.util.ArrayDeque;
 import java.util.ArrayList;
@@ -9,7 +9,7 @@ import java.util.List;
 // 二叉树的中序遍历
 // leetcode94
 // https://leetcode.cn/problems/binary-tree-inorder-traversal/submissions/762583072/
-public class BinaryTreeTraversalRecursion {
+public class InOrderTraversal {
 
     public static class TreeNode {
         public int val;
