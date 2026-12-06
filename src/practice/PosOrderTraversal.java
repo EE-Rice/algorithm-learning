@@ -97,8 +97,8 @@ public class PosOrderTraversal {
 
             while (!stack.isEmpty()) {
                 TreeNode cur = stack.peek();
-                // // 如果存在左孩子，且左孩子没被访问过，且右孩子也没被访问过（防止从右孩子返回时误入左孩子）
-                if (cur.left != null && cur.left != prev && cur.right != prev) { // cur.right != h很重要，可能当前节点左右子树都遍历结束了，又重新判断左孩子
+                // 如果存在左孩子，且左孩子没被访问过，且右孩子也没被访问过（防止从右孩子返回时误入左孩子）
+                if (cur.left != null && cur.left != prev && cur.right != prev) { // cur.right != pre很重要，可能当前节点左右子树都遍历结束了，又重新判断左孩子
                     stack.push(cur.left);
                 } else if (cur.right != null && cur.right != prev) {
                     stack.push(cur.right);
